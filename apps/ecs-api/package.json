@@ -1,0 +1,15 @@
+{
+  "name": "@taskweave/ecs-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@taskweave/core": "*",
+    "@taskweave/ports": "*",
+    "@taskweave/client": "*"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "node --experimental-strip-types src/server.ts"
+  }
+}

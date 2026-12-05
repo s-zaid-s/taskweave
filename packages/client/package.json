@@ -1,0 +1,15 @@
+{
+  "name": "@taskweave/client",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@taskweave/core": "*",
+    "@taskweave/ports": "*",
+    "@taskweave/placement-engine": "*",
+    "@taskweave/storage-offline": "*",
+    "@taskweave/ecs-services": "*"
+  },
+  "scripts": { "build": "tsc -b" }
+}

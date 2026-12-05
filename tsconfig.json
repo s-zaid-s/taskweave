@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/ports" },
+    { "path": "packages/placement-engine" },
+    { "path": "packages/scheduler-engine" },
+    { "path": "packages/storage-offline" },
+    { "path": "packages/ecs-services" },
+    { "path": "packages/client" },
+    { "path": "apps/ecs-api" },
+    { "path": "apps/cluster-chaos" }
+  ]
+}

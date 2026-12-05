@@ -1,0 +1,24 @@
+{
+  "name": "taskweave-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend TypeScript monorepo for TaskWeave — offline-first Amazon Elastic Container Service (ECS) control plane, bin-packing placement engine, rolling deployment circuit breaker, and deterministic cluster chaos simulator.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev:api": "npm run dev --workspace=@taskweave/ecs-api",
+    "sim:chaos": "npm run start --workspace=@taskweave/cluster-chaos",
+    "lint": "eslint packages apps --ext .ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@taskweave/cluster-chaos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@taskweave/core": "*",
+    "@taskweave/ports": "*",
+    "@taskweave/placement-engine": "*",
+    "@taskweave/storage-offline": "*",
+    "@taskweave/client": "*"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node --experimental-strip-types src/chaos-runner.ts"
+  }
+}

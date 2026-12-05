@@ -1,0 +1,9 @@
+{
+  "name": "@taskweave/scheduler-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": { "@taskweave/core": "*", "@taskweave/ports": "*" },
+  "scripts": { "build": "tsc -b" }
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "rootDir": "src", "outDir": "dist" },
+  "references": [
+    { "path": "../../packages/core" },
+    { "path": "../../packages/ports" },
+    { "path": "../../packages/placement-engine" },
+    { "path": "../../packages/storage-offline" },
+    { "path": "../../packages/client" }
+  ],
+  "include": ["src"]
+}
